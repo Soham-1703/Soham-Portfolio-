@@ -106,7 +106,7 @@ export const Hero = () => {
                             animation: 'pulse 3s infinite alternate'
                         }} />
                         <img 
-                            src="/profile.png" 
+                            src="./profile.png" 
                             alt="Soham Rothe" 
                             style={{
                                 width: '380px',
