@@ -145,7 +145,7 @@ export const Education = () => {
         {
             degree: "B.Tech (Computer Engineering)",
             school: "St. Vincent Pallotti College of Engineering and Technology, Nagpur",
-            details: "Graduation: 2026 | CGPA: 6.9"
+            details: "Graduation: 2026 | CGPA: 6.46"
         },
         {
             degree: "HSC (12th Grade)",

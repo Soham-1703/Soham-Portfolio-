@@ -4,15 +4,15 @@ import { FaLinkedin, FaGithub, FaEnvelope } from 'react-icons/fa';
 
 export const Hero = () => {
     return (
-        <section id="home" className="section-container" style={{ 
-            display: 'flex', 
-            flexDirection: 'row', 
+        <section id="home" className="section-container" style={{
+            display: 'flex',
+            flexDirection: 'row',
             justifyContent: 'space-between',
             alignItems: 'center',
             marginTop: '60px'
         }}>
-            <motion.div 
-                className="hero-text" 
+            <motion.div
+                className="hero-text"
                 style={{ maxWidth: '55%', position: 'relative', zIndex: 10 }}
                 initial="hidden"
                 whileInView="visible"
@@ -25,27 +25,27 @@ export const Hero = () => {
                     }
                 }}
             >
-                <motion.h1 
+                <motion.h1
                     variants={{ hidden: { opacity: 0, y: -20 }, visible: { opacity: 1, y: 0, transition: { type: 'spring', bounce: 0.5 } } }}
                     style={{ fontSize: '4.5rem', marginBottom: '1rem', lineHeight: 1.1 }}
                 >
-                    Hi, I'm <span className="animated-gradient-text" style={{ 
-                        textShadow: '0 0 30px rgba(96,165,250,0.5)' 
+                    Hi, I'm <span className="animated-gradient-text" style={{
+                        textShadow: '0 0 30px rgba(96,165,250,0.5)'
                     }}>Soham Rothe</span>
                 </motion.h1>
-                <motion.h2 
+                <motion.h2
                     variants={{ hidden: { opacity: 0, x: -50 }, visible: { opacity: 1, x: 0, transition: { type: 'spring', bounce: 0.4 } } }}
                     style={{ fontSize: '1.8rem', color: 'var(--text-color)', marginBottom: '1.5rem', fontWeight: 400 }}
                 >
-                    Computer Engineering Student & Developer
+                    Computer Engineer
                 </motion.h2>
-                <motion.p 
+                <motion.p
                     variants={{ hidden: { opacity: 0, x: -50 }, visible: { opacity: 1, x: 0, transition: { type: 'spring', bounce: 0.4 } } }}
                     style={{ fontSize: '1.15rem', marginBottom: '2.5rem', opacity: 0.9 }}
                 >
                     I am a highly skilled programmer, web developer, and problem-solver. As a strong communicator and team player, I am eager to contribute to innovative projects and grow professionally. I am currently open to relocation and full-time opportunities.
                 </motion.p>
-                <motion.a 
+                <motion.a
                     href="#contact"
                     variants={{ hidden: { opacity: 0, scale: 0.8 }, visible: { opacity: 1, scale: 1, transition: { type: 'spring', bounce: 0.5 } } }}
                     whileHover={{ scale: 1.05, boxShadow: '0 0 25px rgba(96,165,250,0.8)' }}
@@ -65,24 +65,24 @@ export const Hero = () => {
                 >
                     Get In Touch
                 </motion.a>
-                
-                <motion.div 
+
+                <motion.div
                     variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { type: 'spring', bounce: 0.5, delay: 0.5 } } }}
                     style={{ marginTop: '2rem', display: 'flex', gap: '1.5rem', alignItems: 'center' }}
                 >
-                    <a href="https://linkedin.com" target="_blank" rel="noreferrer" style={{ color: 'var(--text-color)', fontSize: '1.8rem', transition: 'all 0.3s' }} onMouseOver={e => {e.currentTarget.style.color = '#0077b5'; e.currentTarget.style.transform = 'scale(1.2)'}} onMouseOut={e => {e.currentTarget.style.color = 'var(--text-color)'; e.currentTarget.style.transform = 'scale(1)'}}>
+                    <a href="https://linkedin.com" target="_blank" rel="noreferrer" style={{ color: 'var(--text-color)', fontSize: '1.8rem', transition: 'all 0.3s' }} onMouseOver={e => { e.currentTarget.style.color = '#0077b5'; e.currentTarget.style.transform = 'scale(1.2)' }} onMouseOut={e => { e.currentTarget.style.color = 'var(--text-color)'; e.currentTarget.style.transform = 'scale(1)' }}>
                         <FaLinkedin />
                     </a>
-                    <a href="https://github.com" target="_blank" rel="noreferrer" style={{ color: 'var(--text-color)', fontSize: '1.8rem', transition: 'all 0.3s' }} onMouseOver={e => {e.currentTarget.style.color = '#fff'; e.currentTarget.style.transform = 'scale(1.2)'}} onMouseOut={e => {e.currentTarget.style.color = 'var(--text-color)'; e.currentTarget.style.transform = 'scale(1)'}}>
+                    <a href="https://github.com" target="_blank" rel="noreferrer" style={{ color: 'var(--text-color)', fontSize: '1.8rem', transition: 'all 0.3s' }} onMouseOver={e => { e.currentTarget.style.color = '#fff'; e.currentTarget.style.transform = 'scale(1.2)' }} onMouseOut={e => { e.currentTarget.style.color = 'var(--text-color)'; e.currentTarget.style.transform = 'scale(1)' }}>
                         <FaGithub />
                     </a>
-                    <a href="mailto:sohamrothe2004@gmail.com" style={{ color: 'var(--text-color)', fontSize: '1.8rem', transition: 'all 0.3s' }} onMouseOver={e => {e.currentTarget.style.color = '#ea4335'; e.currentTarget.style.transform = 'scale(1.2)'}} onMouseOut={e => {e.currentTarget.style.color = 'var(--text-color)'; e.currentTarget.style.transform = 'scale(1)'}}>
+                    <a href="mailto:sohamrothe2004@gmail.com" style={{ color: 'var(--text-color)', fontSize: '1.8rem', transition: 'all 0.3s' }} onMouseOver={e => { e.currentTarget.style.color = '#ea4335'; e.currentTarget.style.transform = 'scale(1.2)' }} onMouseOut={e => { e.currentTarget.style.color = 'var(--text-color)'; e.currentTarget.style.transform = 'scale(1)' }}>
                         <FaEnvelope />
                     </a>
                 </motion.div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
                 className="hero-img"
                 initial={{ opacity: 0, scale: 0.8, rotateY: 30 }}
                 whileInView={{ opacity: 1, scale: 1, rotateY: 0 }}
@@ -105,9 +105,9 @@ export const Hero = () => {
                             zIndex: -1,
                             animation: 'pulse 3s infinite alternate'
                         }} />
-                        <img 
-                            src="./profile.png" 
-                            alt="Soham Rothe" 
+                        <img
+                            src="./profile.png"
+                            alt="Soham Rothe"
                             style={{
                                 width: '380px',
                                 borderRadius: '25px',
@@ -119,7 +119,7 @@ export const Hero = () => {
                     </Tilt>
                 </motion.div>
             </motion.div>
-            
+
             {/* Scroll Indicator */}
             <motion.div
                 initial={{ opacity: 0 }}
@@ -164,7 +164,7 @@ export const Hero = () => {
                     />
                 </motion.div>
             </motion.div>
-            
+
             <style>{`
                 @keyframes pulse {
                     0% { opacity: 0.4; transform: scale(0.95); }
